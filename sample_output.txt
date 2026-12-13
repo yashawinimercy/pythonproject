@@ -1,0 +1,30 @@
+================================
+     Welcome to AI Chatbot!
+================================
+Please enter your name: Yashawini
+
+Chatbot: Hello Yashawini! How can I help you?
+
+You: Hi
+Chatbot: Hello! How are you?
+
+You: HELLO
+Chatbot: Hello! How are you?
+
+You: What is your name?
+Chatbot: I am your Python Chatbot.
+
+You: How are you?
+Chatbot: I'm doing great! Thank you for asking.
+
+You: Thank you
+Chatbot: You're welcome!
+
+You: What is Python?
+Chatbot: Sorry, I don't understand that. Please ask something else.
+
+You:
+Chatbot: Please enter something.
+
+You: exit
+Chatbot: Goodbye! Have a nice day.
